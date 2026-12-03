@@ -16,7 +16,7 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "@types/dompurify": "3.0.2",
-    "@types/gtag.js": "0.0.12",
+    "@types/gtag.js": "0.0.20",
     "@types/marked": "5.0.0",
     "@types/node": "20.3.2",
     "@types/react": "18.2.14",
